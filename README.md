@@ -1,21 +1,8 @@
 # 🎂 Happy Birthday Surprise
 
-<div align="center">
-
 **A little website made with a lot of love**
 
-![Birthday preview](image1.jpeg)
-
-<p>
-  <a href="https://github.com/himatentu"><strong>Created by Hima Bindu Tentu</strong></a>
-</p>
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-</div>
+[Created by Hima Bindu Tentu](https://github.com/himatentu)
 
 ---
 
@@ -33,15 +20,7 @@ What started as a simple wish became a small, interactive birthday experience fi
 
 ## ✨ Preview
 
-<div align="center">
-
-| | | |
-|:---:|:---:|:---:|
-| ![Memory 1](image1.jpeg) | ![Memory 2](image2.jpeg) | ![Memory 3](image3.jpeg) |
-
-<img src="image4.jpeg" alt="Memory 4" width="500">
-
-</div>
+![Birthday surprise preview](image1.jpeg)
 
 ---
 
@@ -188,12 +167,6 @@ The website currently contains personal details for my sister. To make it for so
 
 ## 👩‍💻 Author
 
-<div align="center">
-
-Made with love by
-
-[**Hima Bindu Tentu**](https://github.com/himatentu)
+Made with love by [**Hima Bindu Tentu**](https://github.com/himatentu).
 
 *Built for a sister who makes life extra special.* 💖
-
-</div>
